@@ -1,16 +1,28 @@
-## Hi there 👋
+ # Hi, I'm Burhan Aftab 👋
 
-<!--
-**burhan-aftab/Burhan-aftab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSCS Student at Hyderabad Institute of Technology and Management Sciences (HITMS).
 
-Here are some ideas to get you started:
+🔐 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Interested in Computer Networking and Information Security.
+
+## My Interests
+- Cybersecurity
+- Network Security
+- Computer Networking
+- Ethical Hacking
+- Programming
+
+## My Learning Journey
+- Learning Cybersecurity Fundamentals
+- Exploring Cisco Packet Tracer
+- Building Programming Projects
+- Improving Networking Skills
+
+## My Projects
+- Getting Started with Cisco Packet Tracer
+- Programming Projects
+- Database Project using LLMs
+
+## Connect With Me
+[LinkedIn](https://www.linkedin.com/in/burhan-aftab-058740452)
